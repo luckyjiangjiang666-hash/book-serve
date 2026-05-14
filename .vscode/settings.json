@@ -1,0 +1,29 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.import.maven.enabled": true,
+    "java.compile.nullAnalysis.mode": "automatic",
+    "[java]": {
+        "editor.defaultFormatter": "redhat.java",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        }
+    },
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-25",
+            "path": "C:\\Users\\admin\\.jdk\\jdk-25.0.2",
+            "default": true
+        },
+        {
+            "name": "JavaSE-17",
+            "path": "D:\\Java_jdk\\jdk-17"
+        }
+    ],
+    "files.exclude": {
+        "**/.metadata": true,
+        "**/.settings": true,
+        "**/.classpath": true,
+        "**/.project": true
+    }
+}

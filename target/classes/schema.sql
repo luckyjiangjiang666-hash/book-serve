@@ -1,0 +1,23 @@
+CREATE TABLE IF NOT EXISTS books (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    title VARCHAR(100) NOT NULL,
+    author VARCHAR(60) NOT NULL,
+    isbn VARCHAR(13) NOT NULL UNIQUE,
+    status INT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS members (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(60) NOT NULL,
+    phone VARCHAR(20) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS borrow_records (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    book_id BIGINT NOT NULL,
+    member_id BIGINT NOT NULL,
+    borrow_date DATETIME NOT NULL,
+    return_date DATETIME NULL,
+    CONSTRAINT fk_borrow_book FOREIGN KEY (book_id) REFERENCES books(id),
+    CONSTRAINT fk_borrow_member FOREIGN KEY (member_id) REFERENCES members(id)
+);
